@@ -1,5 +1,4 @@
-const fs=require('fs');const d=__dirname;
-let s=fs.readFileSync(d+'/src.html','utf8');
-const b=f=>fs.readFileSync(d+'/fonts/'+f).toString('base64');
-s=s.split('{{F_UNB}}').join(b('unbounded.woff2')).split('{{F_MAN}}').join(b('manrope.woff2')).split('{{F_JB}}').join(b('jbmono.woff2'));
-fs.writeFileSync(d+'/../index.html',s);console.log('ok',s.length);
+const fs=require('fs');const d=__dirname;const b=f=>fs.readFileSync(d+'/fonts/'+f).toString('base64');
+const F={'{{F_INTER}}':b('inter.woff2'),'{{F_SERIF}}':b('serif.woff2'),'{{F_SERIFI}}':b('serif-i.woff2')};
+const out=process.argv[2]||d+'/..';fs.mkdirSync(out,{recursive:true});
+for(const [src,dst] of [['src.html','index.html'],['cv-src.html','cv.html']]){let s=fs.readFileSync(d+'/'+src,'utf8');for(const k in F)s=s.split(k).join(F[k]);fs.writeFileSync(out+'/'+dst,s);console.log('ok',dst,s.length)}

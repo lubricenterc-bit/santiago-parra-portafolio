@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CV · Santiago J. Parra Escalante</title>
+<style>
+@font-face{font-family:"Grot";src:url(data:font/woff2;base64,{{F_INTER}}) format("woff2");font-weight:300 800}
+@font-face{font-family:"Serif";src:url(data:font/woff2;base64,{{F_SERIFI}}) format("woff2");font-weight:400;font-style:italic}
+:root{--paper:#F3EFE6;--ink:#121110;--ink2:#47433D;--mute:#8A8378;--hair:rgba(18,17,16,.16);--gold:#A9782A;--forest:#1F3A2D;--red:#C2361B}
+*{box-sizing:border-box;margin:0;padding:0}
+html[lang=es] .en,html[lang=en] .es{display:none!important}
+body{background:#E6E0D3;color:var(--ink);font:400 9.6pt/1.45 "Grot",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+em{font-family:"Serif",Georgia,serif;font-style:italic;font-weight:400}
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:8px;justify-content:center;padding:10px;background:rgba(230,224,211,.92);backdrop-filter:blur(8px)}
+.bar button,.bar a{font:600 12px/1 "Grot",sans-serif;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:99px;padding:9px 14px;text-decoration:none;cursor:pointer}
+.bar button.on{background:var(--ink);color:var(--paper)}
+.page{position:relative;width:210mm;height:297mm;margin:12px auto 40px;background:var(--paper);padding:15mm 15mm 13mm;box-shadow:0 14px 50px rgba(0,0,0,.1);overflow:hidden}
+.arc{position:absolute;right:-52mm;top:-52mm;width:110mm;height:110mm;border:1px solid var(--hair);border-radius:50%}
+.arc2{position:absolute;right:-12mm;top:-12mm;width:58mm;height:58mm;border:1px solid var(--hair);border-radius:50%}
+.arcd{position:absolute;right:15mm;top:15mm;width:7px;height:7px;border-radius:50%;background:var(--red)}
+.lab{font:600 7pt/1.2 "Grot",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+h1{font:700 34pt/.86 "Grot",sans-serif;letter-spacing:-.06em;margin-top:6mm}
+.role{margin-top:4mm;font-size:16pt;line-height:1.1;letter-spacing:-.01em}
+.role em{color:var(--forest)}
+.contact{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin-top:7mm;padding-top:3mm;border-top:1px solid var(--ink)}
+.contact div{font-size:8.6pt;line-height:1.35}
+.contact .lab{display:block;margin-bottom:1mm}
+.sum{margin-top:7mm;font-size:12.4pt;line-height:1.3;letter-spacing:-.01em;max-width:165mm}
+.sum em{color:var(--forest)}
+.body{display:grid;grid-template-columns:1fr 52mm;gap:10mm;margin-top:8mm}
+h2{display:flex;justify-content:space-between;align-items:baseline;font:600 7pt/1 "Grot",sans-serif;letter-spacing:.16em;text-transform:uppercase;padding-bottom:2mm;border-bottom:1px solid var(--ink);margin-bottom:3.5mm}
+h2 em{font-size:10pt;letter-spacing:0;text-transform:none;color:var(--gold)}
+.job{margin-bottom:5mm}
+.jh{display:flex;justify-content:space-between;gap:4mm;align-items:baseline}
+.jh b{font-size:10.6pt;letter-spacing:-.02em;font-weight:650}
+.jh>span{font-size:8pt;color:var(--mute);white-space:nowrap}
+.org{font-size:8.6pt;color:var(--ink2);margin:.6mm 0 1.8mm}
+ul{list-style:none}
+.job li{position:relative;padding-left:4mm;margin:1mm 0;color:var(--ink2)}
+.job li:before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border:1px solid var(--gold);border-radius:50%}
+.pr{display:grid;grid-template-columns:30mm 1fr;gap:3mm;padding:2.2mm 0;border-top:1px solid var(--hair)}
+.pr:first-of-type{border-top:0}
+.pr b{font-size:9.4pt;font-weight:650;letter-spacing:-.01em}
+.pr b small{display:block;font:600 6.6pt/1.4 "Grot",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-top:.6mm}
+.pr p{color:var(--ink2);font-size:8.9pt}
+.side ul li{padding:1.6mm 0;border-bottom:1px solid var(--hair);font-size:9pt}
+.side ul li:last-child{border-bottom:0}
+.side section{margin-bottom:6mm}
+.side p{font-size:9pt;color:var(--ink2)}
+.side p b{display:block;color:var(--ink);font-weight:650}
+.foot{position:absolute;left:15mm;right:15mm;bottom:10mm;display:flex;justify-content:space-between;font-size:7.4pt;color:var(--mute);border-top:1px solid var(--hair);padding-top:2.5mm}
+@media screen and (max-width:820px){
+  .page{width:auto;height:auto;margin:8px;padding:22px 16px 60px}
+  .body,.contact{grid-template-columns:1fr 1fr}.body{grid-template-columns:1fr}
+  body{font-size:14px}h1{font-size:42px}
+}
+@page{size:A4;margin:0}
+@media print{body{background:var(--paper)}.bar{display:none}.page{margin:0;box-shadow:none}}
+</style>
+</head>
+<body>
+<div class="bar"><button data-l="es">Español</button><button data-l="en">English</button><a href="./"><span class="es">Portafolio</span><span class="en">Portfolio</span></a></div>
+<main class="page">
+  <div class="arc"></div><div class="arc2"></div><div class="arcd"></div>
+  <div class="lab"><span class="es">Currículum</span><span class="en">Résumé</span> · MMXXVI</div>
+  <h1>Santiago J.<br>Parra Escalante</h1>
+  <p class="role">Product Builder — <em class="es">sistemas de gestión y automatización con IA</em><em class="en">business systems &amp; AI automation</em></p>
+  <div class="contact">
+    <div><span class="lab">WhatsApp</span>+58 424 541 8095</div>
+    <div><span class="lab"><span class="es">Correo</span><span class="en">Email</span></span>santiagoparra0302@gmail.com</div>
+    <div><span class="lab"><span class="es">Base</span><span class="en">Based in</span></span>Barquisimeto, Venezuela</div>
+    <div><span class="lab"><span class="es">Modalidad</span><span class="en">Work mode</span></span><span class="es">Remoto · 8:00–17:00 GMT-4</span><span class="en">Remote · 8:00–17:00 GMT-4</span></div>
+  </div>
+  <p class="sum"><span class="es">Socio y operador de un taller automotriz que digitalicé de punta a punta. Diseño y llevo a producción sistemas de gestión para negocios con inventario, cobros en varias monedas y clientes que deben volver. Defino las reglas del negocio, dirijo agentes de IA y <em>verifico cada cifra con pruebas.</em></span><span class="en">Partner and operator of an auto service shop I digitized end to end. I design and ship management systems for businesses with inventory, multi-currency payments and customers who need to come back. I define the business rules, direct AI agents and <em>verify every figure with tests.</em></span></p>
+
+  <div class="body">
+    <div>
+      <h2><span class="es">Experiencia</span><span class="en">Experience</span><em>i.</em></h2>
+      <div class="job">
+        <div class="jh"><b><span class="es">Socio industrial y gerente de operaciones</span><span class="en">Operating Partner &amp; Operations Manager</span></b><span>2024 — <span class="es">hoy</span><span class="en">present</span></span></div>
+        <div class="org"><span class="es">Taller de lubricación y mecánica automotriz · Barquisimeto</span><span class="en">Auto lubrication &amp; repair shop · Barquisimeto, Venezuela</span></div>
+        <ul>
+          <li><span class="es">Asumí la gestión del negocio y logré un crecimiento sostenido de la facturación.</span><span class="en">Took over the business and drove sustained revenue growth.</span></li>
+          <li><span class="es">Dirigí un equipo de hasta 6 personas entre mecánicos, caja y administración.</span><span class="en">Led a team of up to 6 across mechanics, cashier and administration.</span></li>
+          <li><span class="es">Implementé un CRM y asesoría al cliente que aumentaron la retención.</span><span class="en">Introduced a CRM and customer advisory that increased retention.</span></li>
+          <li><span class="es">Digitalicé la operación completa: cada venta, cobro y servicio queda registrado.</span><span class="en">Digitized the whole operation: every sale, payment and service is recorded.</span></li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="jh"><b><span class="es">Desarrollador independiente de producto</span><span class="en">Independent Product Builder</span></b><span>2024 — <span class="es">hoy</span><span class="en">present</span></span></div>
+        <div class="org"><span class="es">Sistemas propios y para clientes</span><span class="en">Own and client systems</span></div>
+        <div class="pr"><b><span class="es">Sistema del taller</span><span class="en">Shop system</span><small><span class="es">En producción</span><span class="en">In production</span></small></b><p><span class="es">Órdenes, caja en dólares y bolívares con tasa oficial automática, inventario con escáner, compras, nómina, conciliación de ventas en cuotas y CRM. Cálculos de dinero cubiertos por pruebas.</span><span class="en">Work orders, USD/VES register with automatic official rate, barcode inventory, purchasing, payroll, installment-sales reconciliation and CRM. Money logic covered by tests.</span></p></div>
+        <div class="pr"><b><span class="es">Distribuidora</span><span class="en">Distributor</span><small><span class="es">Cliente</span><span class="en">Client</span></small></b><p><span class="es">Pedidos, facturación interna, cobranza en varias monedas, inventario, compras y préstamos de mercancía. Web y app Android/iOS.</span><span class="en">Orders, internal invoicing, multi-currency collections, inventory, purchasing and consignment. Web plus Android/iOS app.</span></p></div>
+        <div class="pr"><b>Bothoo<small><span class="es">2 empresas</span><span class="en">2 companies</span></small></b><p><span class="es">API que identifica productos por código de barras o foto con IA y estandariza sus fichas e imágenes.</span><span class="en">API that identifies products from a barcode or photo using AI and standardizes their data and images.</span></p></div>
+        <div class="pr"><b><span class="es">Arnés multiagente</span><span class="en">Multi-agent harness</span><small><span class="es">Uso diario</span><span class="en">Daily use</span></small></b><p><span class="es">Coordina a Claude, Codex y Gemini: cola de tareas, revisión cruzada y pull requests aprobados desde el teléfono.</span><span class="en">Orchestrates Claude, Codex and Gemini: task queue, cross-review and pull requests approved from a phone.</span></p></div>
+        <div class="pr"><b><span class="es">App comunitaria</span><span class="en">Community app</span><small>11 <span class="es">usuarios</span><span class="en">users</span></small></b><p><span class="es">Calendario, asistencia, foro y notificaciones push.</span><span class="en">Calendar, attendance, forum and push notifications.</span></p></div>
+      </div>
+    </div>
+    <aside class="side">
+      <section><h2><span class="es">Negocio</span><span class="en">Business</span><em>a.</em></h2><ul>
+        <li><span class="es">Procesos y reglas de negocio</span><span class="en">Processes &amp; business rules</span></li>
+        <li><span class="es">Finanzas en varias monedas</span><span class="en">Multi-currency finance</span></li>
+        <li><span class="es">Inventario y punto de venta</span><span class="en">Inventory &amp; point of sale</span></li>
+        <li><span class="es">CRM y retención</span><span class="en">CRM &amp; retention</span></li>
+        <li><span class="es">Liderazgo de equipos</span><span class="en">Team leadership</span></li></ul></section>
+      <section><h2><span class="es">Tecnología</span><span class="en">Technology</span><em>b.</em></h2><ul>
+        <li>TypeScript · React · Next.js</li><li>PostgreSQL · Supabase</li><li>Railway · GitHub · PWA</li><li>n8n · REST APIs</li><li>Claude Code · Codex · Gemini</li></ul></section>
+      <section><h2><span class="es">Formación</span><span class="en">Education</span><em>c.</em></h2>
+        <p><b><span class="es">Comercio Internacional</span><span class="en">International Trade</span></b>Universidad Yacambú · <span class="es">en curso</span><span class="en">in progress</span></p></section>
+      <section><h2><span class="es">Idiomas</span><span class="en">Languages</span><em>d.</em></h2><ul>
+        <li><span class="es">Español · nativo</span><span class="en">Spanish · native</span></li><li><span class="es">Inglés · B1</span><span class="en">English · B1</span></li></ul></section>
+    </aside>
+  </div>
+  <div class="foot"><span>Santiago J. Parra Escalante</span><span>Barquisimeto · MMXXVI</span></div>
+</main>
+<script>
+(function(){var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+function set(l){document.documentElement.lang=l;document.querySelectorAll('.bar button').forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});try{localStorage.setItem('lang',l)}catch(e){}}
+var s=null;try{s=localStorage.getItem('lang')}catch(e){}
+set(q||s||'es');document.querySelectorAll('.bar button').forEach(function(b){b.onclick=function(){set(b.dataset.l)}});})();
+</script>
+</body>
+</html>
